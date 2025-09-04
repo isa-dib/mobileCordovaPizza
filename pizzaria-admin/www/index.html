@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="Content-Security-Policy" content="default-src *; style-src *; media-src *; img-src * data: content:;">
+        <meta name="format-detection" content="telephone=no">
+        <meta name="msapplication-tap-highlight" content="no">
+        <meta name="viewport" content="initial-scale=1, width=device-width, viewport-fit=cover">
+        <meta name="color-scheme" content="light dark">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Dekko&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/index.css">
+        <title>Pizza Admin</title>
+    </head>
+    <body>
+        <!-- exibirá a lista das pizzas já cadastradas e permitir que novas pizzas sejam adicionadas à base de dados da pizzaria -->
+        <div class="app-lista" id="applista">
+            <div class="logo">
+                <h2>Pizza Admin</h2>
+            </div>
+            <div class="superior" id="listaPizzas">
+            </div>
+            <div class="inferior">
+                <button class="botao-novo" id="btnNovo">Novo</button>
+            </div>
+        </div>
+
+        <div class="app-cadastro" id="appcadastro">
+            <div class="imagem" id="imagem"></div>
+
+            <div class="form">
+                <div class="form-linha">
+                    <div class="form-linha-esq">Pizza: </div>
+
+                    <div class="form-linha-dir">
+                        <input type="text" id="pizza">
+                    </div>
+                </div>
+
+                <div class="form-linha">
+                    <div class="form-linha-esq">Preço:</div>
+
+                    <div class="form-linha-dir">
+                        <input type="text" id="preco">
+                    </div>
+                </div>
+            </div>
+
+            <div class="botoes">
+                <button class="botao" id="btnFoto">Foto</button>
+                <button class="botao" id="btnSalvar">Salvar</button>
+                <button class="botao" id="btnExcluir">Excluir</button>
+                <button class="botao" id="btnCancelar">Cancelar</button>
+            </div>
+
+        </div>
+
+        <script src="cordova.js"></script>
+        <script src="js/index.js"></script>
+    </body>
+</html>

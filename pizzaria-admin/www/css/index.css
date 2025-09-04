@@ -1,0 +1,135 @@
+body {
+    -webkit-touch-callout: none;
+    -webkit-text-size-adjust: none;
+    background-color:#E4E4E4;
+    font-family: system-ui, -apple-system, -apple-system-font, 'Segoe UI', 'Roboto', sans-serif;
+    font-size:12px;
+    height:100vh;
+    margin:0px;
+    padding:0px;
+    padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+    width:100%;
+}
+h2 {
+    font-family: "Bagel Fat One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: #d84315;
+}
+
+.app-lista {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    width:99%;
+    height: 95%;
+    background-color: #fefefe;
+}
+
+.superior {
+    flex: 10;
+    overflow: auto;
+    background-color: #fff8f0;
+    border-radius: 30px;
+    margin: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.inferior {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.linha {
+    position: relative;
+    padding: 10px;
+    border: solid;
+    font-size: 20px;
+}
+
+.botao-novo {
+    display: block;
+    width: 50%;
+    background: #ff7043;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.app-cadastro {
+    background-color: #fefefe;
+    display: none;
+    flex-direction: column;
+    width:99%;
+    height: 90%
+}
+
+.imagem {
+    flex: 4;
+    background-color: grey;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.form {
+    flex: 4;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    background-color: #fff8f0;
+    border-radius: 30px;
+    margin: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-linha {
+    display: flex;
+    align-items: flex-start;
+    margin-left: 3dvh;
+    flex-direction: column;
+    
+}
+
+.form-linha-esq {
+    flex: 1;
+    padding-bottom: 3px;
+}
+
+.form-linha-dir {
+    flex: 5;
+}
+
+.botoes {
+    padding-top: 5px;
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+}
+
+.botao {
+    flex: 1;
+    display: block;
+    width: 50%;
+    background: #ff7043;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 3px;
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+}
